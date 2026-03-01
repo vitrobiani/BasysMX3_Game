@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "screen.h": "c",
+        "maze.h": "c",
+        "led.h": "c",
+        "keypad.h": "c",
+        "movement.h": "c",
+        "game_def.h": "c",
+        "def.h": "c",
+        "segment_display.h": "c"
+    }
+}
